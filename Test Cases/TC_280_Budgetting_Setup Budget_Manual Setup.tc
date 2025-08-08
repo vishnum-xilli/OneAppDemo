@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_280_Budgetting_Setup Budget_Manual Setup</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8f428e6b-6532-4ba7-839f-16f11dfd0277</testCaseGuid>
+</TestCaseEntity>
